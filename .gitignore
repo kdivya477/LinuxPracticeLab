@@ -1,0 +1,25 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Database backups
+*.dump
+*.sql
+*.backup
+
+# macOS and IDE
+.DS_Store
+.idea/
+
+# Java / Maven
+backend/target/
+*.class
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Logs
+*.log
