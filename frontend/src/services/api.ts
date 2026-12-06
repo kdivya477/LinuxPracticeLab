@@ -70,10 +70,10 @@ export interface ProcessSummary {
 // Ubuntu monitoring response
 export interface UbuntuMetrics {
   hostname: string;
-  operatingSystem: string;
+  operating_system: string;
   architecture: string;
-  cpuUsagePercent: number;
-  uptimeSeconds: number;
+  cpu_usage_percent: number;
+  uptime_seconds: number;
   memory: {
     total_kb: number;
     used_kb: number;
